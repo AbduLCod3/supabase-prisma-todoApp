@@ -33,6 +33,7 @@ export default async function Home() {
           placeholder="Add a New Todo"
           className="shadow appearance-none border rounded py-2 px-3 text-grey-darker mb-4 text-black"
         />
+        {/* Comment DATABASE_URL="postgresql://postgres.momfszokofcyjcnobrdj:Kasmo@143@aws-1-us-east-1.pooler.supabase.com:5432/postgres" */}
         <button
           type="submit"
           className="bg-blue-500 hover:bg-blue-700  text-white font-bold py-2 px-3 rounded ml-2"
